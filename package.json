@@ -1,0 +1,14 @@
+{
+  "name": "qa-interview-mission",
+  "version": "1.0.0",
+  "main": "playwright.config.ts",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.2"
+  }
+}
